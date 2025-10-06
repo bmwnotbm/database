@@ -1,7 +1,7 @@
 <?php
 require __DIR__ . '/config_mysqli.php';
 
-$email = 'bembuu@gmail.com.com';
+$email = 'bembuu@gmail.com';
 $name  = 'bem';
 $plain = 'Wordpass12.'; // เปลี่ยนตามต้องการ
 
